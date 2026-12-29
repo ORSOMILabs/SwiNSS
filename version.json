@@ -1,0 +1,7 @@
+{
+  "versionCode": 7,
+  "versionName": "1.4.1",
+  "apkUrl": "https://github.com/ORSOMILabs/TramiHUB/releases/download/v1.4.1/app-release.apk",
+  "sha256": "26e31bcb2a25266e29f7342b7b0454fa5d47a52cb0c3856ecefce8a7fc416948",
+  "notes": "• Actualizador integrado: ahora TramiHub te avisa al abrir cuando haya una nueva versión disponible.\n• NSS IMSS regresa a vista limpia dentro de la app.\n• Corrección automática de espacios duplicados en KioskoNSS."
+}

@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.1",
-  "apkUrl": "https://github.com/ORSOMILabs/TramiHUB/releases/download/v1.4.1/app-release.apk",
-  "sha256": "26e31bcb2a25266e29f7342b7b0454fa5d47a52cb0c3856ecefce8a7fc416948",
-  "notes": "• Actualizador integrado: ahora TramiHub te avisa al abrir cuando haya una nueva versión disponible.\n• NSS IMSS regresa a vista limpia dentro de la app.\n• Corrección automática de espacios duplicados en KioskoNSS."
+  "versionCode": 8,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/ORSOMILabs/SwiNSS/releases/download/v1.5.0/app-release.apk",
+  "sha256": "aecf61901d1d20047b4d8b1648c4b3ef4b301c4b84cc2b36936c39baf178a460",
+  "notes": "• Nueva identidad SwiNSS con ícono adaptativo de escudo y tema rojo suizo con blanco.\n• Nueva categoría Herramientas con «NSS Dígito Verificador» (consulta con dígito resaltado e historial para copiar o borrar).\n• Actualizador integrado: ahora la app te avisa al abrir cuando haya una nueva versión disponible.\n• NSS IMSS en vista limpia y corrección automática de espacios duplicados en KioskoNSS."
 }

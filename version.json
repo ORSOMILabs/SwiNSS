@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/ORSOMILabs/SwiNSS/releases/download/v1.5.0/app-release.apk",
-  "sha256": "aecf61901d1d20047b4d8b1648c4b3ef4b301c4b84cc2b36936c39baf178a460",
-  "notes": "• Nueva identidad SwiNSS con ícono adaptativo de escudo y tema rojo suizo con blanco.\n• Nueva categoría Herramientas con «NSS Dígito Verificador» (consulta con dígito resaltado e historial para copiar o borrar).\n• Actualizador integrado: ahora la app te avisa al abrir cuando haya una nueva versión disponible.\n• NSS IMSS en vista limpia y corrección automática de espacios duplicados en KioskoNSS."
+  "versionCode": 9,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/ORSOMILabs/SwiNSS/releases/download/v1.6.0/app-release.apk",
+  "sha256": "c3c3a3c94660d2714d168b6b1ce22c70f1c7300daa35a8afbbe8c94f3d73ed3c",
+  "notes": "• Nueva herramienta «Calcular RFC» con homoclave (Persona Física), homoclave resaltada, historial con copia/borrado y botón «¡Valídalo aquí!» directo al validador oficial del SAT.\n• Encabezados más limpios en NSS Dígito Verificador y Calcular RFC."
 }

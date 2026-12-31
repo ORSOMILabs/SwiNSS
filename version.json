@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/ORSOMILabs/SwiNSS/releases/download/v1.6.0/app-release.apk",
-  "sha256": "c3c3a3c94660d2714d168b6b1ce22c70f1c7300daa35a8afbbe8c94f3d73ed3c",
-  "notes": "• Nueva herramienta «Calcular RFC» con homoclave (Persona Física), homoclave resaltada, historial con copia/borrado y botón «¡Valídalo aquí!» directo al validador oficial del SAT.\n• Encabezados más limpios en NSS Dígito Verificador y Calcular RFC."
+  "versionCode": 10,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/ORSOMILabs/SwiNSS/releases/download/v1.6.1/app-release.apk",
+  "sha256": "7a57abe938965d9834a968df100ba46254f4788683e90fc5727156532ac266e1",
+  "notes": "• Corrección del dígito verificador del RFC (Módulo 11) para resultados exactos en todos los casos.\n• Limpieza automática de nombres en Calcular RFC y KioskoNSS (sin espacios repetidos ni caracteres especiales, permitiendo el punto).\n• Guardado más rápido en Calcular RFC usando solo el primer nombre.\n• Ya puedes pegar directo en Localizar Afore el NSS o CURP copiado desde KioskoNSS."
 }
